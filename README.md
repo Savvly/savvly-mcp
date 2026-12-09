@@ -7,7 +7,7 @@
 -->
 # Savvly MCP server — `com.savvly/savvly`
 
-Savvly offers longevity-linked, SEC-registered investment products — built on the Savvly 80+ fund — that invests pooled contributions in a low-cost S&P 500 ETF and makes milestone cash payouts at ages 80, 85, 90, and 95, turning a longer life into a financial reward rather than a risk.
+Savvly offers longevity-linked, SEC-registered investment products — built on the Savvly 80+ Fund — that invests pooled contributions in a low-cost S&P 500 index ETF, such as Vanguard's VOO, and makes milestone payouts in shares at ages 80, 85, 90 and 95, turning a longer life into a financial reward rather than a risk.
 
 Savvly MCP lets financial advisors, planning tools, and AI agents query fund data, model projections, and compare against alternative retirement products directly, in real time, in any conversation, and without any manual lookup.
 
