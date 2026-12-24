@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.savvly/savvly",
   "description": "Savvly MCP: query fund data, model projections, and compare against alternative retirement products.",
-  "version": "1.0.123",
+  "version": "1.0.124",
   "repository": {
     "url": "https://github.com/Savvly/savvly-mcp",
     "source": "github"
@@ -18,7 +18,7 @@
     {
       "registryType": "npm",
       "identifier": "@savvly/mcp-server",
-      "version": "1.0.123",
+      "version": "1.0.124",
       "transport": {
         "type": "stdio"
       },
@@ -27,7 +27,7 @@
     {
       "registryType": "pypi",
       "identifier": "savvly-mcp-server",
-      "version": "1.0.123",
+      "version": "1.0.124",
       "transport": {
         "type": "stdio"
       },
@@ -36,7 +36,7 @@
     {
       "registryType": "nuget",
       "identifier": "Savvly.McpServer",
-      "version": "1.0.123",
+      "version": "1.0.124",
       "transport": {
         "type": "stdio"
       },
@@ -44,15 +44,15 @@
     },
     {
       "registryType": "oci",
-      "identifier": "ghcr.io/savvly/savvly-mcp-server:1.0.123",
+      "identifier": "ghcr.io/savvly/savvly-mcp-server:1.0.124",
       "transport": {
         "type": "stdio"
       }
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/Savvly/savvly-mcp/releases/download/v1.0.123/savvly-mcp-server.mcpb",
-      "fileSha256": "c7c860219f8ea85c2ed7b4cd44c9ed95c4fbbe15520e6298d54a3b9055c6726d",
+      "identifier": "https://github.com/Savvly/savvly-mcp/releases/download/v1.0.124/savvly-mcp-server.mcpb",
+      "fileSha256": "1a8d757330205891b8509000decab0e3f490dec0d157ab321b1b1cb696bd13eb",
       "transport": {
         "type": "stdio"
       }
